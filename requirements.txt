@@ -1,0 +1,20 @@
+# CodeAlpha Secure Coding Review - Project Dependencies
+# ====================================================
+
+# Web Framework
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Security and Code Analysis
+bandit==1.7.5
+bandit[toml]==1.7.5
+
+
+
+# Additional Security Tools
+# Uncomment for additional security analysis:
+# safety==2.3.5  # Vulnerability checker
+# pylint==3.0.0  # Code quality and security checks

@@ -1,0 +1,134 @@
+# .gitignore for CodeAlpha Secure Coding Review
+# ===============================================
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Testing
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+vulnerable_app.db
+secure_app.db
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Security tools output
+bandit_report.html
+bandit_report.json
+bandit_report.csv
+bandit_report.txt
+
+# Screenshots (store in git)
+# Note: Uncomment if you want to ignore screenshots
+# screenshots/*.png
+# screenshots/*.jpg
+
+# Node modules (if using npm tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# IDE temp files
+.idea/
+.vscode/
+*.code-workspace
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+
+# Important: DO NOT COMMIT THESE FILES
+# ===========================================
+# .env - Contains SECRET_KEY
+# *.db - Contains user data
+# venv/ - Virtual environment
+# __pycache__/ - Compiled Python files
+# .idea/ - IDE configuration
+# .vscode/ - VS Code configuration
+
+# Keep in repository
+# ==================
+# README.md - Project documentation
+# audit_report.md - Security report
+# vulnerable_app.py - Educational code
+# secure_app.py - Secure implementation
+# requirements.txt - Dependencies
+# .env.example - Environment template
+# COMMANDS.md - Command reference
+# audit_report.md - Detailed security analysis
